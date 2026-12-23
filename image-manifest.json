@@ -1,0 +1,111 @@
+{
+  "owner": "Gunika Sohal",
+  "asset_format": "WebP",
+  "target_directory": "public/images/",
+  "assets": [
+    {
+      "path": "01-about-me/professional-headshot.webp",
+      "dimensions": [
+        1179,
+        895
+      ],
+      "original": "IMG_9088.jpeg"
+    },
+    {
+      "path": "02-college/thapar-campus-garden.webp",
+      "dimensions": [
+        1179,
+        838
+      ],
+      "original": "IMG_9090.jpeg"
+    },
+    {
+      "path": "03-research/nit-hamirpur-certificate.webp",
+      "dimensions": [
+        1179,
+        873
+      ],
+      "original": "IMG_9091.jpeg"
+    },
+    {
+      "path": "04-experience/prophecy-internship-keepsakes.webp",
+      "dimensions": [
+        1179,
+        1544
+      ],
+      "original": "IMG_9092.jpeg"
+    },
+    {
+      "path": "03-research/ticsr-book-of-abstracts.webp",
+      "dimensions": [
+        1179,
+        1479
+      ],
+      "original": "IMG_9093.jpeg"
+    },
+    {
+      "path": "03-research/ticsr-with-colleague.webp",
+      "dimensions": [
+        1179,
+        1441
+      ],
+      "original": "IMG_9094.jpeg"
+    },
+    {
+      "path": "05-leadership/ctd-joint-overall-event-coordinator.webp",
+      "dimensions": [
+        1179,
+        1313
+      ],
+      "original": "IMG_9095.jpeg"
+    },
+    {
+      "path": "05-leadership/corp-eureka-event-speaking.webp",
+      "dimensions": [
+        1167,
+        611
+      ],
+      "original": "IMG_9096.jpeg"
+    },
+    {
+      "path": "05-leadership/ctd-team.webp",
+      "dimensions": [
+        1179,
+        778
+      ],
+      "original": "IMG_9097.jpeg"
+    },
+    {
+      "path": "06-beyond-the-resume/casual-portrait.webp",
+      "dimensions": [
+        1011,
+        864
+      ],
+      "original": "IMG_9098.jpeg"
+    },
+    {
+      "path": "06-beyond-the-resume/outdoor-candid.webp",
+      "dimensions": [
+        1179,
+        1408
+      ],
+      "original": "IMG_9099.jpeg"
+    },
+    {
+      "path": "02-college/campus-evening-architecture.webp",
+      "dimensions": [
+        1153,
+        1371
+      ],
+      "original": "IMG_9100.jpeg"
+    },
+    {
+      "path": "06-beyond-the-resume/fun-candid-portrait.webp",
+      "dimensions": [
+        1179,
+        1254
+      ],
+      "original": "IMG_9101.jpeg"
+    }
+  ]
+}
